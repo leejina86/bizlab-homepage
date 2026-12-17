@@ -1259,6 +1259,18 @@ ol {
   z-index: 2;
 }
 
+.principles .eyebrow {
+  color: var(--gold);
+}
+
+.principles .section-title {
+  color: var(--cream);
+}
+
+.principles .lead {
+  color: rgba(247, 243, 232, 0.82);
+}
+
 .principles__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
