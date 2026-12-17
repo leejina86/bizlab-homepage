@@ -15,7 +15,7 @@
    *    Script 웹앱 등)를 넣으면 그쪽으로 POST 합니다.
    *    비워 두면 입력 내용을 담은 메일을 기본 메일 앱으로 열어 드립니다.
    * ------------------------------------------------------------------ */
-  var FORM_ENDPOINT = ""; // 예: "https://formspree.io/f/xxxxxxx"
+  var FORM_ENDPOINT = "https://formspree.io/f/mqpblopz"; // Formspree: BIZLAB 상담 및 지원
   var CONTACT_EMAIL = "bizlab0525@gmail.com";
 
   /* ------------------------------------------------------------------ *
