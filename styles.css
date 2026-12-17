@@ -1768,10 +1768,14 @@ ol {
 }
 
 .consent-text {
-  margin-top: 8px;
-  font-size: 12.5px;
-  line-height: 21px;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 23px;
   color: var(--muted);
+}
+
+.consent-text + .consent {
+  margin-top: 14px;
 }
 
 .consent-text a {
