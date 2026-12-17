@@ -43,6 +43,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: hidden;
   background: var(--cream);
   color: var(--ink);
   font-family: var(--font);
@@ -413,7 +414,7 @@ ol {
 
 .hero__lead {
   margin-top: 22px;
-  max-width: 560px;
+  max-width: 620px;
   font-size: 18px;
   line-height: 30px;
   color: var(--on-dark-muted);
@@ -894,9 +895,9 @@ ol {
   z-index: 1;
   background: linear-gradient(
     90deg,
-    rgba(10, 44, 33, 0.94) 0%,
-    rgba(10, 44, 33, 0.8) 45%,
-    rgba(10, 44, 33, 0.66) 100%
+    rgba(10, 44, 33, 0.95) 0%,
+    rgba(10, 44, 33, 0.8) 55%,
+    rgba(10, 44, 33, 0.45) 100%
   );
 }
 
@@ -1250,12 +1251,7 @@ ol {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(
-    90deg,
-    rgba(10, 44, 33, 0.96) 0%,
-    rgba(10, 44, 33, 0.9) 55%,
-    rgba(10, 44, 33, 0.78) 100%
-  );
+  background: linear-gradient(rgba(15, 61, 46, 0.92) 0%, rgba(10, 44, 33, 0.95) 100%);
 }
 
 .principles .wrap {
@@ -1572,8 +1568,11 @@ ol {
   grid-column: span 1;
 }
 
-.form-grid--three {
+.form-row {
+  grid-column: 1 / -1;
+  display: grid;
   grid-template-columns: repeat(3, 1fr);
+  gap: 20px 24px;
 }
 
 .field label,
@@ -2230,7 +2229,7 @@ ol {
   }
 
   .form-grid,
-  .form-grid--three {
+  .form-row {
     grid-template-columns: 1fr;
   }
 
