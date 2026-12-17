@@ -380,7 +380,7 @@ ol {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 55%;
+  object-position: center 60%;
 }
 
 .hero__overlay {
@@ -414,7 +414,7 @@ ol {
 
 .hero__lead {
   margin-top: 22px;
-  max-width: 620px;
+  max-width: 560px;
   font-size: 18px;
   line-height: 30px;
   color: var(--on-dark-muted);
